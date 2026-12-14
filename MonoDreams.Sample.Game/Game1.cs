@@ -6,8 +6,8 @@ namespace MonoDreams.Sample.Game;
 
 public class Game1 : Microsoft.Xna.Framework.Game
 {
-    private GraphicsDeviceManager _graphics;
-    private SpriteBatch _spriteBatch;
+    private GraphicsDeviceManager _graphics = null!;
+    private SpriteBatch _spriteBatch = null!;
 
     public Game1()
     {

@@ -25,7 +25,7 @@ the sample nodes, desktop game, and tests reference MonoGame.
 - `MonoDreams.Runtime` - core runtime library.
 - `MonoDreams.Sample.Nodes` - MonoGame-aware sample node library.
 - `MonoDreams.Sample.Game` - cross-platform MonoGame desktop sample.
-- `MonoDreams.Tests` - xUnit tests for the runtime and sample nodes.
+- `MonoDreams.Tests` - NUnit tests for the runtime and sample nodes.
 
 Build the solution with `dotnet build MonoDreams.sln` and run tests with
 `dotnet test MonoDreams.sln`.
