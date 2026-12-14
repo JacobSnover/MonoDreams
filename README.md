@@ -17,30 +17,15 @@ This platform gives creators multiple ways
 to express that control.
 
 
-Scene
- ├── Actor
- │     └── Graph
- │           ├── Node
- │           ├── Node
- │           └── Connection
- │
- ├── Actor
- │     └── Graph
- │
- └── Blackboard
+## Projects
 
-Node
- ├── Input Ports
- └── Output Ports
+All projects target .NET 10. `MonoDreams.Runtime` is independent of MonoGame;
+the sample nodes, desktop game, and tests reference MonoGame.
 
-Port
- └── SignalType
+- `MonoDreams.Runtime` - core runtime library.
+- `MonoDreams.Sample.Nodes` - MonoGame-aware sample node library.
+- `MonoDreams.Sample.Game` - cross-platform MonoGame desktop sample.
+- `MonoDreams.Tests` - xUnit tests for the runtime and sample nodes.
 
-Connection
- ├── SourcePortId
- └── TargetPortId
-
-AssetReference
-
-GraphExecutor
-RuntimeContext
+Build the solution with `dotnet build MonoDreams.sln` and run tests with
+`dotnet test MonoDreams.sln`.
